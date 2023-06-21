@@ -20,7 +20,7 @@ User guide
 
 # [Overview](#Overview)
 
-Larsoft common batch and workflow tools are contained in ups product [larbatch](https://github.com/LArSoft/larbatch), which is built and distributed as part of `larsoft`. Larbatch tools are built on top of Fermilab `jobsub_client` batch submission tools. For general information about jobsub_client and the Fermilab batch system, refer to articles on the [jobsub wiki](https://cdcvs.fnal.gov/redmine/projects/jobsub/wiki) and the [fife wiki](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Getting_Started_on_GPCF).
+Larsoft common batch and workflow tools are contained in ups product [larbatch](https://github.com/LArSoft/larbatch), which is built and distributed as part of `larsoft`. Larbatch tools are built on top of Fermilab `jobsub_lite` batch submission tools. For general information about 'jobsub_lite' and the Fermilab batch system, refer to articles on the [jobsub_lite wiki](https://fifewiki.fnal.gov/wiki/Jobsub_Lite) and the [fife wiki](https://cdcvs.fnal.gov/redmine/projects/fife/wiki/Getting_Started_on_GPCF).
 
 No other part of larsoft is dependent on `larbatch`, and `larbatch` is not setup as a dependent of the `larsoft` umbrella ups product. Rather, `larbatch` is intended to be a dependent of experiment-specific ups products (see [this article](Admin_guide.md) for instructions on configuring `larbatch` for a specific experiment.
 
